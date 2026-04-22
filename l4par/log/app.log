@@ -1,0 +1,57 @@
+2026-04-21 20:42:11,318 [INFO] worker.test: Thread started
+2026-04-21 20:42:11,419 [INFO] worker.test: Thread stopped
+2026-04-21 20:47:22,780 [INFO] SensorCam: Camera '/dev/video0' opened at 1280x720
+2026-04-21 20:47:22,780 [INFO] HeadlessWindow: Headless mode: frames → output  at 30.0 fps
+2026-04-21 20:47:22,780 [INFO] worker.Sensor0: Thread started
+2026-04-21 20:47:22,780 [INFO] worker.Sensor1: Thread started
+2026-04-21 20:47:22,781 [INFO] worker.Sensor2: Thread started
+2026-04-21 20:47:22,781 [INFO] worker.Camera: Thread started
+2026-04-21 20:47:22,781 [INFO] __main__: Running. Press 'q' / ESC to quit (auto-stop in 5.0s).
+2026-04-21 20:47:27,781 [INFO] __main__: Duration 5.0 s elapsed — stopping
+2026-04-21 20:47:27,782 [INFO] worker.Sensor2: Thread stopped — Sensor2     produced=     5  dropped=    0  actual_hz=   0.98
+2026-04-21 20:47:27,785 [INFO] worker.Sensor0: Thread stopped — Sensor0     produced=   493  dropped=  343  actual_hz=  96.59
+2026-04-21 20:47:27,789 [INFO] worker.Sensor1: Thread stopped — Sensor1     produced=    50  dropped=    0  actual_hz=   9.79
+2026-04-21 20:47:27,799 [INFO] worker.Camera: Thread stopped — Camera      produced=    46  dropped=    0  actual_hz=   9.16
+2026-04-21 20:47:27,807 [INFO] HeadlessWindow: HeadlessWindow closed after 151 frames
+2026-04-21 20:47:27,807 [INFO] __main__: Shutdown complete
+2026-04-21 20:47:27,900 [INFO] SensorCam: Camera '/dev/video0' released
+2026-04-21 20:59:27,086 [INFO] SensorCam: Camera '/dev/video0' opened at 1280x720
+2026-04-21 20:59:27,086 [ERROR] WindowImage: Cannot create window: OpenCV(4.13.0) /io/opencv/modules/highgui/src/window.cpp:1284: error: (-2:Unspecified error) The function is not implemented. Rebuild the library with Windows, GTK+ 2.x or Cocoa support. If you are on Ubuntu or Debian, install libgtk2.0-dev and pkg-config, then re-run cmake or configure script in function 'cvNamedWindow'
+
+2026-04-21 20:59:27,086 [CRITICAL] __main__: Cannot initialise display — aborting
+2026-04-21 20:59:27,087 [INFO] SensorCam: Camera '/dev/video0' released
+2026-04-21 20:59:59,154 [INFO] SensorCam: Camera '/dev/video0' opened at 1280x720
+2026-04-21 20:59:59,155 [ERROR] WindowImage: Cannot create window: OpenCV(4.13.0) /io/opencv/modules/highgui/src/window.cpp:1284: error: (-2:Unspecified error) The function is not implemented. Rebuild the library with Windows, GTK+ 2.x or Cocoa support. If you are on Ubuntu or Debian, install libgtk2.0-dev and pkg-config, then re-run cmake or configure script in function 'cvNamedWindow'
+
+2026-04-21 20:59:59,155 [CRITICAL] __main__: Cannot initialise display — aborting
+2026-04-21 20:59:59,156 [INFO] SensorCam: Camera '/dev/video0' released
+2026-04-21 21:02:13,166 [INFO] SensorCam: Camera '/dev/video0' opened at 1280x720
+2026-04-21 21:02:13,731 [INFO] WindowImage: Window created at 30.0 fps
+2026-04-21 21:02:13,731 [INFO] worker.Sensor0: Thread started
+2026-04-21 21:02:13,732 [INFO] worker.Sensor1: Thread started
+2026-04-21 21:02:13,732 [INFO] worker.Sensor2: Thread started
+2026-04-21 21:02:13,732 [INFO] worker.Camera: Thread started
+2026-04-21 21:02:13,732 [INFO] __main__: Running. Press 'q' / ESC to quit.
+2026-04-21 21:03:39,783 [INFO] __main__: Interrupted by user (Ctrl-C)
+2026-04-21 21:03:39,786 [INFO] worker.Sensor0: Thread stopped — Sensor0     produced=  8491  dropped= 6244  actual_hz=  97.92
+2026-04-21 21:03:39,838 [INFO] worker.Camera: Thread stopped — Camera      produced=   857  dropped=    0  actual_hz=   9.89
+2026-04-21 21:03:39,840 [INFO] worker.Sensor1: Thread stopped — Sensor1     produced=   860  dropped=    0  actual_hz=   9.91
+2026-04-21 21:03:40,744 [INFO] worker.Sensor2: Thread stopped — Sensor2     produced=    87  dropped=    0  actual_hz=   0.99
+2026-04-21 21:03:40,747 [INFO] WindowImage: Window destroyed
+2026-04-21 21:03:40,748 [INFO] __main__: Shutdown complete
+2026-04-21 21:03:40,750 [INFO] SensorCam: Camera '/dev/video0' released
+2026-04-21 21:08:11,977 [INFO] SensorCam: Camera '/dev/video0' opened at 1280x720
+2026-04-21 21:08:12,034 [INFO] WindowImage: Window created at 30.0 fps
+2026-04-21 21:08:12,034 [INFO] worker.Sensor0: Thread started
+2026-04-21 21:08:12,034 [INFO] worker.Sensor1: Thread started
+2026-04-21 21:08:12,034 [INFO] worker.Sensor2: Thread started
+2026-04-21 21:08:12,035 [INFO] worker.Camera: Thread started
+2026-04-21 21:08:12,035 [INFO] __main__: Running. Press 'q' or ESC to quit.
+2026-04-21 21:08:39,562 [INFO] __main__: Interrupted by user
+2026-04-21 21:08:39,566 [INFO] worker.Sensor0: Thread stopped
+2026-04-21 21:08:39,573 [INFO] worker.Sensor1: Thread stopped
+2026-04-21 21:08:39,651 [INFO] worker.Camera: Thread stopped
+2026-04-21 21:08:40,040 [INFO] worker.Sensor2: Thread stopped
+2026-04-21 21:08:40,042 [INFO] WindowImage: Window destroyed
+2026-04-21 21:08:40,042 [INFO] __main__: Shutdown complete
+2026-04-21 21:08:40,047 [INFO] SensorCam: Camera '/dev/video0' released
